@@ -12,17 +12,22 @@ Used Google Colaboratory to introduce the idea of solving sustems of equations w
 
 Used transition matrices/Markov chains. (https://github.com/willyd520/Math311_Linear_Algebra/blob/main/Copy_of_The_Ski_Hill_Transition_Matrices_and_Markov_Chains.ipynb)
 
-  3. Sports Teams Rankings
+  3. Secret Number
+
+Used data points to create a polynomial regression
+(https://github.com/willyd520/Math311_Linear_Algebra/blob/main/Copy_of_Math_311_secret_number.ipynb)
+
+  4. Sports Teams Rankings
 
 Used examples to create overall rankings for a few sports teams based on previous games played
 (https://github.com/willyd520/Math311_Linear_Algebra/blob/main/Copy_of_Sports_Teams_Rankings.ipynb)
 
-  4. Gram-Schmidt Orthonormalization Process
+  5. Gram-Schmidt Orthonormalization Process
 
 This one I coded myself. Just an example of the Gram-Schmidt Orthonormalization process done with Python.
 (https://github.com/willyd520/Math311_Linear_Algebra/blob/main/gram_schmidtorthonormalization.ipynb)
 
-  5. Explore Impacts of Eigenvalues for Non-square matrices
+  6. Explore Impacts of Eigenvalues for Non-square matrices
      
 Used singular values to see their effects on images.
 (https://github.com/willyd520/Math311_Linear_Algebra/blob/main/Another_copy_of_Explore_Impact_of_Eigenvalues_for_non_square_matrices.ipynb)
