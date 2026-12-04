@@ -15,3 +15,5 @@ Used transition matrices/Markov chains. https://github.com/willyd520/Math311_Lin
   3. Sports Teams Rankings
 
   4. Gram-Schmidt Orthonormalization Process
+
+  5. Explore Impacts of Eigenvalues for Non-square matrices
